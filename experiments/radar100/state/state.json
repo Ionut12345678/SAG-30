@@ -1,5 +1,5 @@
 {
-  "last_scanned_date": "2026-12-16",
+  "last_scanned_date": "2026-12-21",
   "runs": [
     {
       "new_signals": 6,
@@ -140,6 +140,13 @@
       "scanned_at_utc": "2026-12-17T18:24:49.518134+00:00",
       "session": "2026-12-16",
       "total_signals": 100
+    },
+    {
+      "new_signals": 12,
+      "run_id": "51154669377",
+      "scanned_at_utc": "2026-12-22T19:54:34.706577+00:00",
+      "session": "2026-12-21",
+      "total_signals": 112
     }
   ],
   "signals": [
@@ -2750,6 +2757,11 @@
           "gross_pct": 1.4729,
           "net_10bps_each_side_pct": 1.2702
         },
+        "20": {
+          "date": "2026-12-18",
+          "gross_pct": -4.4059,
+          "net_10bps_each_side_pct": -4.5969
+        },
         "5": {
           "date": "2026-11-27",
           "gross_pct": 0.809,
@@ -2758,7 +2770,7 @@
       },
       "signal_close": 1096.61999512,
       "signal_date": "2026-11-18",
-      "status": "tracking",
+      "status": "matured",
       "strategy": "momentum",
       "symbol": "COST"
     },
@@ -2777,6 +2789,11 @@
           "gross_pct": 6.6126,
           "net_10bps_each_side_pct": 6.3995
         },
+        "20": {
+          "date": "2026-12-18",
+          "gross_pct": 5.8664,
+          "net_10bps_each_side_pct": 5.6549
+        },
         "5": {
           "date": "2026-11-27",
           "gross_pct": 4.325,
@@ -2785,7 +2802,7 @@
       },
       "signal_close": 122.36000061,
       "signal_date": "2026-11-18",
-      "status": "tracking",
+      "status": "matured",
       "strategy": "momentum",
       "symbol": "DIS"
     },
@@ -2804,6 +2821,11 @@
           "gross_pct": 6.6126,
           "net_10bps_each_side_pct": 6.3995
         },
+        "20": {
+          "date": "2026-12-18",
+          "gross_pct": 5.8664,
+          "net_10bps_each_side_pct": 5.6549
+        },
         "5": {
           "date": "2026-11-27",
           "gross_pct": 4.325,
@@ -2812,7 +2834,7 @@
       },
       "signal_close": 122.36000061,
       "signal_date": "2026-11-18",
-      "status": "tracking",
+      "status": "matured",
       "strategy": "trend_volume",
       "symbol": "DIS"
     },
@@ -2831,6 +2853,11 @@
           "gross_pct": -0.5093,
           "net_10bps_each_side_pct": -0.7081
         },
+        "20": {
+          "date": "2026-12-18",
+          "gross_pct": -2.9415,
+          "net_10bps_each_side_pct": -3.1354
+        },
         "5": {
           "date": "2026-11-27",
           "gross_pct": 0.6776,
@@ -2839,7 +2866,7 @@
       },
       "signal_close": 98.08999634,
       "signal_date": "2026-11-18",
-      "status": "tracking",
+      "status": "matured",
       "strategy": "momentum",
       "symbol": "KO"
     },
@@ -2858,6 +2885,11 @@
           "gross_pct": 2.5069,
           "net_10bps_each_side_pct": 2.3021
         },
+        "20": {
+          "date": "2026-12-18",
+          "gross_pct": -1.5203,
+          "net_10bps_each_side_pct": -1.7171
+        },
         "5": {
           "date": "2026-11-27",
           "gross_pct": 7.6581,
@@ -2866,7 +2898,7 @@
       },
       "signal_close": 127.36000061,
       "signal_date": "2026-11-18",
-      "status": "tracking",
+      "status": "matured",
       "strategy": "momentum",
       "symbol": "WMT"
     },
@@ -2885,6 +2917,11 @@
           "gross_pct": -9.5595,
           "net_10bps_each_side_pct": -9.7402
         },
+        "20": {
+          "date": "2026-12-21",
+          "gross_pct": 16.5535,
+          "net_10bps_each_side_pct": 16.3206
+        },
         "5": {
           "date": "2026-11-30",
           "gross_pct": -5.4547,
@@ -2893,7 +2930,7 @@
       },
       "signal_close": 346.6499939,
       "signal_date": "2026-11-19",
-      "status": "tracking",
+      "status": "matured",
       "strategy": "momentum",
       "symbol": "AVGO"
     },
@@ -2912,6 +2949,11 @@
           "gross_pct": 2.3138,
           "net_10bps_each_side_pct": 2.1094
         },
+        "20": {
+          "date": "2026-12-21",
+          "gross_pct": -3.8591,
+          "net_10bps_each_side_pct": -4.0512
+        },
         "5": {
           "date": "2026-11-30",
           "gross_pct": 0.7279,
@@ -2920,7 +2962,7 @@
       },
       "signal_close": 1093.82995605,
       "signal_date": "2026-11-19",
-      "status": "tracking",
+      "status": "matured",
       "strategy": "momentum",
       "symbol": "COST"
     },
@@ -2939,6 +2981,11 @@
           "gross_pct": 8.9938,
           "net_10bps_each_side_pct": 8.776
         },
+        "20": {
+          "date": "2026-12-21",
+          "gross_pct": 8.0145,
+          "net_10bps_each_side_pct": 7.7987
+        },
         "5": {
           "date": "2026-11-30",
           "gross_pct": 6.2464,
@@ -2947,7 +2994,7 @@
       },
       "signal_close": 120.25,
       "signal_date": "2026-11-19",
-      "status": "tracking",
+      "status": "matured",
       "strategy": "momentum",
       "symbol": "DIS"
     },
@@ -2966,6 +3013,11 @@
           "gross_pct": 8.9938,
           "net_10bps_each_side_pct": 8.776
         },
+        "20": {
+          "date": "2026-12-21",
+          "gross_pct": 8.0145,
+          "net_10bps_each_side_pct": 7.7987
+        },
         "5": {
           "date": "2026-11-30",
           "gross_pct": 6.2464,
@@ -2974,7 +3026,7 @@
       },
       "signal_close": 120.25,
       "signal_date": "2026-11-19",
-      "status": "tracking",
+      "status": "matured",
       "strategy": "trend_volume",
       "symbol": "DIS"
     },
@@ -2987,6 +3039,11 @@
           "date": "2026-12-08",
           "gross_pct": -1.5416,
           "net_10bps_each_side_pct": -1.7384
+        },
+        "10": {
+          "date": "2026-12-21",
+          "gross_pct": 18.6642,
+          "net_10bps_each_side_pct": 18.4271
         },
         "5": {
           "date": "2026-12-14",
@@ -3010,6 +3067,11 @@
           "gross_pct": 1.7643,
           "net_10bps_each_side_pct": 1.561
         },
+        "10": {
+          "date": "2026-12-21",
+          "gross_pct": 30.3819,
+          "net_10bps_each_side_pct": 30.1214
+        },
         "5": {
           "date": "2026-12-14",
           "gross_pct": 13.531,
@@ -3031,6 +3093,11 @@
           "date": "2026-12-08",
           "gross_pct": -0.6507,
           "net_10bps_each_side_pct": -0.8492
+        },
+        "10": {
+          "date": "2026-12-21",
+          "gross_pct": 2.5305,
+          "net_10bps_each_side_pct": 2.3256
         },
         "5": {
           "date": "2026-12-14",
@@ -3054,6 +3121,11 @@
           "gross_pct": -2.8748,
           "net_10bps_each_side_pct": -3.0688
         },
+        "10": {
+          "date": "2026-12-21",
+          "gross_pct": -7.8211,
+          "net_10bps_each_side_pct": -8.0053
+        },
         "5": {
           "date": "2026-12-14",
           "gross_pct": -7.2844,
@@ -3075,6 +3147,11 @@
           "date": "2026-12-08",
           "gross_pct": 1.2864,
           "net_10bps_each_side_pct": 1.084
+        },
+        "10": {
+          "date": "2026-12-21",
+          "gross_pct": 0.2783,
+          "net_10bps_each_side_pct": 0.0779
         },
         "5": {
           "date": "2026-12-14",
@@ -3098,6 +3175,11 @@
           "gross_pct": -1.1254,
           "net_10bps_each_side_pct": -1.323
         },
+        "10": {
+          "date": "2026-12-21",
+          "gross_pct": 5.7521,
+          "net_10bps_each_side_pct": 5.5408
+        },
         "5": {
           "date": "2026-12-14",
           "gross_pct": -7.3598,
@@ -3120,6 +3202,11 @@
           "gross_pct": -1.6477,
           "net_10bps_each_side_pct": -1.8442
         },
+        "10": {
+          "date": "2026-12-21",
+          "gross_pct": 5.5905,
+          "net_10bps_each_side_pct": 5.3795
+        },
         "5": {
           "date": "2026-12-14",
           "gross_pct": -2.2222,
@@ -3133,12 +3220,85 @@
       "symbol": "TSLA"
     },
     {
-      "entry_date": null,
-      "entry_open": null,
+      "entry_date": "2026-12-17",
+      "entry_open": 369.2289351,
       "id": "a8432fde6c2b6b9aa8b0",
-      "outcomes": {},
+      "outcomes": {
+        "1": {
+          "date": "2026-12-18",
+          "gross_pct": 5.7149,
+          "net_10bps_each_side_pct": 5.5037
+        }
+      },
       "signal_close": 360.67999268,
       "signal_date": "2026-12-16",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "AVGO"
+    },
+    {
+      "entry_date": "2026-12-17",
+      "entry_open": 125.75,
+      "id": "fd6b0afa839e0d59f4cd",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-18",
+          "gross_pct": 2.6799,
+          "net_10bps_each_side_pct": 2.4748
+        }
+      },
+      "signal_close": 126.23999786,
+      "signal_date": "2026-12-16",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "DIS"
+    },
+    {
+      "entry_date": "2026-12-17",
+      "entry_open": 692.0300293,
+      "id": "0105da89ff3267f3a314",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-18",
+          "gross_pct": 2.9522,
+          "net_10bps_each_side_pct": 2.7465
+        }
+      },
+      "signal_close": 677.90997314,
+      "signal_date": "2026-12-16",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "META"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "ebd431b00d6e9365d3a8",
+      "outcomes": {},
+      "signal_close": 504.94000244,
+      "signal_date": "2026-12-21",
+      "status": "pending_next_open",
+      "strategy": "momentum",
+      "symbol": "AMD"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "20b49be189cc9b02fa0b",
+      "outcomes": {},
+      "signal_close": 269.61999512,
+      "signal_date": "2026-12-21",
+      "status": "pending_next_open",
+      "strategy": "momentum",
+      "symbol": "AMZN"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "18e7ea7e844f23cab574",
+      "outcomes": {},
+      "signal_close": 399.79000854,
+      "signal_date": "2026-12-21",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "AVGO"
@@ -3146,10 +3306,21 @@
     {
       "entry_date": null,
       "entry_open": null,
-      "id": "fd6b0afa839e0d59f4cd",
+      "id": "26e98e57dfc9e9c739a9",
       "outcomes": {},
-      "signal_close": 126.23999786,
-      "signal_date": "2026-12-16",
+      "signal_close": 581.44000244,
+      "signal_date": "2026-12-21",
+      "status": "pending_next_open",
+      "strategy": "momentum",
+      "symbol": "CAT"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "4e0db2bcf68859dee3ce",
+      "outcomes": {},
+      "signal_close": 130.72999573,
+      "signal_date": "2026-12-21",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "DIS"
@@ -3157,13 +3328,79 @@
     {
       "entry_date": null,
       "entry_open": null,
-      "id": "0105da89ff3267f3a314",
+      "id": "01bf7b75cbdfafbf462f",
       "outcomes": {},
-      "signal_close": 677.90997314,
-      "signal_date": "2026-12-16",
+      "signal_close": 290.16000366,
+      "signal_date": "2026-12-21",
+      "status": "pending_next_open",
+      "strategy": "momentum",
+      "symbol": "GOOGL"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "39050523ce8abf080f57",
+      "outcomes": {},
+      "signal_close": 59.20000076,
+      "signal_date": "2026-12-21",
+      "status": "pending_next_open",
+      "strategy": "momentum",
+      "symbol": "INTC"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "932b73146817051de68a",
+      "outcomes": {},
+      "signal_close": 722.48999023,
+      "signal_date": "2026-12-21",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "META"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "e0339f5334b117de5d22",
+      "outcomes": {},
+      "signal_close": 63.06999969,
+      "signal_date": "2026-12-21",
+      "status": "pending_next_open",
+      "strategy": "momentum",
+      "symbol": "NFLX"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "17fe71a5ed05ce966a84",
+      "outcomes": {},
+      "signal_close": 141.44000244,
+      "signal_date": "2026-12-21",
+      "status": "pending_next_open",
+      "strategy": "momentum",
+      "symbol": "NVDA"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "6b06ff0c674b26633074",
+      "outcomes": {},
+      "signal_close": 165.1499939,
+      "signal_date": "2026-12-21",
+      "status": "pending_next_open",
+      "strategy": "momentum",
+      "symbol": "QCOM"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "143dfcf4cf099f43f1b6",
+      "outcomes": {},
+      "signal_close": 391.54000854,
+      "signal_date": "2026-12-21",
+      "status": "pending_next_open",
+      "strategy": "momentum",
+      "symbol": "TSLA"
     }
   ],
   "version": 1
