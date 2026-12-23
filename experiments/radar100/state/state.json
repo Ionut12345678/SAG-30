@@ -147,6 +147,13 @@
       "scanned_at_utc": "2026-12-22T19:54:34.706577+00:00",
       "session": "2026-12-21",
       "total_signals": 112
+    },
+    {
+      "new_signals": 0,
+      "run_id": "51420305533",
+      "scanned_at_utc": "2026-12-23T19:35:00.500728+00:00",
+      "session": "2026-12-21",
+      "total_signals": 112
     }
   ],
   "signals": [
