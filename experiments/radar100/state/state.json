@@ -1,5 +1,5 @@
 {
-  "last_scanned_date": "2026-12-21",
+  "last_scanned_date": "2026-12-23",
   "runs": [
     {
       "new_signals": 6,
@@ -154,6 +154,13 @@
       "scanned_at_utc": "2026-12-23T19:35:00.500728+00:00",
       "session": "2026-12-21",
       "total_signals": 112
+    },
+    {
+      "new_signals": 8,
+      "run_id": "51653150826",
+      "scanned_at_utc": "2026-12-24T19:30:13.322539+00:00",
+      "session": "2026-12-23",
+      "total_signals": 120
     }
   ],
   "signals": [
@@ -3278,12 +3285,216 @@
       "symbol": "META"
     },
     {
-      "entry_date": null,
-      "entry_open": null,
+      "entry_date": "2026-12-22",
+      "entry_open": 479.29998779,
       "id": "ebd431b00d6e9365d3a8",
-      "outcomes": {},
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 1.7359,
+          "net_10bps_each_side_pct": 1.5326
+        }
+      },
       "signal_close": 504.94000244,
       "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "AMD"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 270.79998779,
+      "id": "20b49be189cc9b02fa0b",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 0.901,
+          "net_10bps_each_side_pct": 0.6994
+        }
+      },
+      "signal_close": 269.61999512,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "AMZN"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 385.1000061,
+      "id": "18e7ea7e844f23cab574",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 3.7782,
+          "net_10bps_each_side_pct": 3.5709
+        }
+      },
+      "signal_close": 399.79000854,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "AVGO"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 568.0,
+      "id": "26e98e57dfc9e9c739a9",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 3.2394,
+          "net_10bps_each_side_pct": 3.0332
+        }
+      },
+      "signal_close": 581.44000244,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "CAT"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 131.88999939,
+      "id": "4e0db2bcf68859dee3ce",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 2.3125,
+          "net_10bps_each_side_pct": 2.1081
+        }
+      },
+      "signal_close": 130.72999573,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "DIS"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 287.64001465,
+      "id": "01bf7b75cbdfafbf462f",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 0.6188,
+          "net_10bps_each_side_pct": 0.4178
+        }
+      },
+      "signal_close": 290.16000366,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "GOOGL"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 57.18999863,
+      "id": "39050523ce8abf080f57",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 1.4163,
+          "net_10bps_each_side_pct": 1.2137
+        }
+      },
+      "signal_close": 59.20000076,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "INTC"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 729.9699707,
+      "id": "932b73146817051de68a",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 0.0342,
+          "net_10bps_each_side_pct": -0.1656
+        }
+      },
+      "signal_close": 722.48999023,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "META"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 63.33000183,
+      "id": "e0339f5334b117de5d22",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 2.2422,
+          "net_10bps_each_side_pct": 2.0379
+        }
+      },
+      "signal_close": 63.06999969,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "NFLX"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 134.8999939,
+      "id": "17fe71a5ed05ce966a84",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 4.381,
+          "net_10bps_each_side_pct": 4.1725
+        }
+      },
+      "signal_close": 141.44000244,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "NVDA"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 161.22000122,
+      "id": "6b06ff0c674b26633074",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 1.8422,
+          "net_10bps_each_side_pct": 1.6387
+        }
+      },
+      "signal_close": 165.1499939,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "QCOM"
+    },
+    {
+      "entry_date": "2026-12-22",
+      "entry_open": 387.29000854,
+      "id": "143dfcf4cf099f43f1b6",
+      "outcomes": {
+        "1": {
+          "date": "2026-12-23",
+          "gross_pct": 1.7377,
+          "net_10bps_each_side_pct": 1.5344
+        }
+      },
+      "signal_close": 391.54000854,
+      "signal_date": "2026-12-21",
+      "status": "tracking",
+      "strategy": "momentum",
+      "symbol": "TSLA"
+    },
+    {
+      "entry_date": null,
+      "entry_open": null,
+      "id": "bf954fc2873e7b1a7da7",
+      "outcomes": {},
+      "signal_close": 487.61999512,
+      "signal_date": "2026-12-23",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "AMD"
@@ -3291,10 +3502,10 @@
     {
       "entry_date": null,
       "entry_open": null,
-      "id": "20b49be189cc9b02fa0b",
+      "id": "051cbe8c82415daf79bd",
       "outcomes": {},
-      "signal_close": 269.61999512,
-      "signal_date": "2026-12-21",
+      "signal_close": 273.23999023,
+      "signal_date": "2026-12-23",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "AMZN"
@@ -3302,10 +3513,10 @@
     {
       "entry_date": null,
       "entry_open": null,
-      "id": "18e7ea7e844f23cab574",
+      "id": "5670a0d98a9dd0edf2fe",
       "outcomes": {},
-      "signal_close": 399.79000854,
-      "signal_date": "2026-12-21",
+      "signal_close": 399.6499939,
+      "signal_date": "2026-12-23",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "AVGO"
@@ -3313,10 +3524,10 @@
     {
       "entry_date": null,
       "entry_open": null,
-      "id": "26e98e57dfc9e9c739a9",
+      "id": "3b816cfed869b46bc80e",
       "outcomes": {},
-      "signal_close": 581.44000244,
-      "signal_date": "2026-12-21",
+      "signal_close": 586.40002441,
+      "signal_date": "2026-12-23",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "CAT"
@@ -3324,10 +3535,10 @@
     {
       "entry_date": null,
       "entry_open": null,
-      "id": "4e0db2bcf68859dee3ce",
+      "id": "d323e8f359e81cd43efc",
       "outcomes": {},
-      "signal_close": 130.72999573,
-      "signal_date": "2026-12-21",
+      "signal_close": 134.94000244,
+      "signal_date": "2026-12-23",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "DIS"
@@ -3335,21 +3546,10 @@
     {
       "entry_date": null,
       "entry_open": null,
-      "id": "01bf7b75cbdfafbf462f",
+      "id": "6ec1e506f55b2f50e92e",
       "outcomes": {},
-      "signal_close": 290.16000366,
-      "signal_date": "2026-12-21",
-      "status": "pending_next_open",
-      "strategy": "momentum",
-      "symbol": "GOOGL"
-    },
-    {
-      "entry_date": null,
-      "entry_open": null,
-      "id": "39050523ce8abf080f57",
-      "outcomes": {},
-      "signal_close": 59.20000076,
-      "signal_date": "2026-12-21",
+      "signal_close": 58.0,
+      "signal_date": "2026-12-23",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "INTC"
@@ -3357,10 +3557,10 @@
     {
       "entry_date": null,
       "entry_open": null,
-      "id": "932b73146817051de68a",
+      "id": "2176ef333594bd3375f3",
       "outcomes": {},
-      "signal_close": 722.48999023,
-      "signal_date": "2026-12-21",
+      "signal_close": 730.2199707,
+      "signal_date": "2026-12-23",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "META"
@@ -3368,46 +3568,13 @@
     {
       "entry_date": null,
       "entry_open": null,
-      "id": "e0339f5334b117de5d22",
+      "id": "fd1daeb2a182f5aeac5e",
       "outcomes": {},
-      "signal_close": 63.06999969,
-      "signal_date": "2026-12-21",
+      "signal_close": 64.75,
+      "signal_date": "2026-12-23",
       "status": "pending_next_open",
       "strategy": "momentum",
       "symbol": "NFLX"
-    },
-    {
-      "entry_date": null,
-      "entry_open": null,
-      "id": "17fe71a5ed05ce966a84",
-      "outcomes": {},
-      "signal_close": 141.44000244,
-      "signal_date": "2026-12-21",
-      "status": "pending_next_open",
-      "strategy": "momentum",
-      "symbol": "NVDA"
-    },
-    {
-      "entry_date": null,
-      "entry_open": null,
-      "id": "6b06ff0c674b26633074",
-      "outcomes": {},
-      "signal_close": 165.1499939,
-      "signal_date": "2026-12-21",
-      "status": "pending_next_open",
-      "strategy": "momentum",
-      "symbol": "QCOM"
-    },
-    {
-      "entry_date": null,
-      "entry_open": null,
-      "id": "143dfcf4cf099f43f1b6",
-      "outcomes": {},
-      "signal_close": 391.54000854,
-      "signal_date": "2026-12-21",
-      "status": "pending_next_open",
-      "strategy": "momentum",
-      "symbol": "TSLA"
     }
   ],
   "version": 1
